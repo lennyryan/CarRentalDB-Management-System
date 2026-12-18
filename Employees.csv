@@ -1,0 +1,13 @@
+employee_id,first_name,last_name,email,phone_number,employee_role
+1,Anna,Neumann,anna.neumann@carrental.example,+49-30-555-1001,Rental Agent
+2,Paul,Zimmermann,paul.zimmermann@carrental.example,+49-30-555-1002,Branch Manager
+3,Mila,Braun,mila.braun@carrental.example,+49-30-555-1003,Rental Agent
+4,Ben,Kruger,ben.kruger@carrental.example,+49-30-555-1004,Vehicle Inspector
+5,Clara,Hartmann,clara.hartmann@carrental.example,+49-30-555-1005,Rental Agent
+6,Jonas,Lange,jonas.lange@carrental.example,+49-30-555-1006,Customer Service
+7,Ella,Schmitt,ella.schmitt.7@carrental.example,+49-30-555-2007,Rental Agent
+8,David,Frank,david.frank.8@carrental.example,+49-30-555-2008,Vehicle Inspector
+9,Lily,Schmidt,lily.schmidt.9@carrental.example,+49-30-555-2009,Customer Service
+10,Joseph,Schulze,joseph.schulze.10@carrental.example,+49-30-555-2010,Rental Agent
+11,Chloe,Krause,chloe.krause.11@carrental.example,+49-30-555-2011,Branch Supervisor
+12,Matthew,Meier,matthew.meier.12@carrental.example,+49-30-555-2012,Rental Agent
